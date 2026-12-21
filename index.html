@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ALI TECH</title>
+<link rel="icon" type="image/png" href="alitech.PNG">
+<style>
+body {
+  background-color: black;
+  text-align: center;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 30px 20px;
+
+  font-family: Arial, Helvetica, sans-serif;
+
+  background:
+    radial-gradient(circle at top left, #1e3a8a 0%, transparent 35%),
+    radial-gradient(circle at bottom right, #312e81 0%, transparent 35%),
+    #070b14;
+
+  color: white;
+}
+
+.container {
+  width: 100%;
+  max-width: 460px;
+
+  text-align: center;
+}
+
+
+.profile {
+  margin-bottom: 30px;
+}
+
+
+.avatar {
+  width: 200px;
+  height: 200px;
+  margin: 0 auto 16px;
+padding: 20px;
+  border-radius: 50%;
+  overflow: hidden;
+
+  border: 3px solid rgba(255,255,255,0.15);
+
+  box-shadow:
+    0 0 30px rgba(37,99,235,0.35);
+}
+.avatar img {
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  display: block;
+}
+
+  border: 3px solid rgba(255,255,255,0.15);
+
+  font-size: 24px;
+  font-weight: 800;
+
+  box-shadow:
+    0 0 30px rgba(37,99,235,0.35);
+}
+
+
+.profile h1 {
+  font-size: 32px;
+  font-weight: 800;
+
+  margin-bottom: 7px;
+}
+
+
+.profile p {
+  color: #94a3b8;
+  font-size: 15px;
+}
+
+
+.social-links {
+  display: flex;
+  flex-direction: column;
+
+  gap: 14px;
+}
+
+
+.social {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  width: 100%;
+  height: 66px;
+
+  padding: 8px 18px;
+
+  border-radius: 18px;
+
+  text-decoration: none;
+
+  color: white;
+
+  background: rgba(255,255,255,0.07);
+
+  border: 1px solid rgba(255,255,255,0.10);
+
+  backdrop-filter: blur(15px);
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    border 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+
+
+.icon {
+  width: 48px;
+  height: 48px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 14px;
+
+  background: rgba(255,255,255,0.08);
+
+  font-size: 22px;
+
+  transition:
+    transform 0.35s ease,
+    background 0.35s ease;
+}
+
+
+
+.name {
+  flex: 1;
+
+  text-align: left;
+
+  margin-left: 15px;
+
+  font-size: 17px;
+  font-weight: 600;
+}
+
+
+.arrow {
+  font-size: 14px;
+
+  color: #64748b;
+
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease;
+}
+
+
+.social:hover {
+  transform: translateY(-5px) scale(1.015);
+
+  background: rgba(255,255,255,0.11);
+
+  border-color: rgba(255,255,255,0.25);
+}
+
+
+.social:hover .icon {
+  transform: rotate(-8deg) scale(1.12);
+}
+
+
+.social:hover .arrow {
+  transform: translate(3px,-3px);
+
+  color: white;
+}
+.photoshop:hover {
+  box-shadow:
+    0 10px 35px rgba(49, 168, 255, 0.30);
+}
+
+.photoshop:hover .icon {
+  background: #31a8ff;
+  color: white;
+  transform: rotate(-8deg) scale(1.12);
+}
+
+.photoshop:hover .arrow {
+  color: #31a8ff;
+}
+
+.location:hover {
+  box-shadow:
+    0 10px 35px rgba(234, 67, 53, 0.30);
+}
+
+.location:hover .icon {
+  background: #ea4335;
+  color: white;
+  transform: rotate(-8deg) scale(1.12);
+}
+
+.location:hover .arrow {
+  color: #ea4335;
+}
+
+.instagram:hover {
+  box-shadow:
+    0 10px 35px rgba(225,48,108,0.25);
+}
+
+.instagram:hover .icon {
+  background: linear-gradient(
+    135deg,
+    #833ab4,
+    #fd1d1d,
+    #fcb045
+  );
+}
+
+
+.facebook:hover {
+  box-shadow:
+    0 10px 35px rgba(24,119,242,0.25);
+}
+
+.facebook:hover .icon {
+  background: #1877f2;
+}
+
+
+.tiktok:hover {
+  box-shadow:
+    0 10px 35px rgba(0,242,234,0.20);
+}
+
+.tiktok:hover .icon {
+  background: #000;
+  color: #00f2ea;
+}
+
+.snapchat:hover {
+  box-shadow:
+    0 10px 35px rgba(255, 252, 0, 0.30);
+}
+
+.snapchat:hover .icon {
+  background: #fffc00;
+  color: #000;
+  transform: rotate(-8deg) scale(1.12);
+}
+
+
+.telegram:hover {
+  box-shadow:
+    0 10px 35px rgba(36,161,222,0.25);
+}
+
+.telegram:hover .icon {
+  background: #24a1de;
+}
+
+
+.whatsapp:hover {
+  box-shadow:
+    0 10px 35px rgba(37,211,102,0.25);
+}
+
+.whatsapp:hover .icon {
+  background: #25d366;
+}
+
+
+footer {
+  margin-top: 28px;
+
+  color: #64748b;
+
+  font-size: 13px;
+}
+
+
+
+@media (max-width: 480px) {
+
+  body {
+    padding: 25px 15px;
+  }
+
+  .social {
+    height: 62px;
+  }
+
+  .icon {
+    width: 44px;
+    height: 44px;
+  }
+
+  .profile h1 {
+    font-size: 28px;
+  }
+
+}
+</style>
+
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ALI - Social Media</title>
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- Profile -->
+    <div class="profile">
+
+      <div class="avatar">
+        <img src="alitech.PNG" alt="ALI">
+      </div>
+
+      <h1>ALI TECH</h1><br>
+      
+
+    </div>
+
+
+    <!-- Social Links -->
+    <div class="social-links">
+<!-- Photoshop -->
+<a class="social photoshop"
+   href="https://drive.google.com/file/d/1p_O2euCTz2v-igE9stiC-3tupsEPtMpJ/view"
+   target="_blank">
+
+  <span class="icon">
+    <i class="fa-solid fa-p"></i>
+  </span>
+
+  <span class="name">
+    Adobe Photoshop Download
+  </span>
+
+  <span class="arrow">
+    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+  </span>
+
+</a> 
+
+<br>
+
+<!-- Location -->
+<a class="social location"
+   href="https://maps.app.goo.gl/pQEcHbPH9how3ADY9?g_st=ic"
+   target="_blank">
+
+  <span class="icon">
+    <i class="fa-solid fa-location-dot"></i>
+  </span>
+
+  <span class="name">
+    My Location 
+  </span>
+
+  <span class="arrow">
+    <i class="fa-solid fa-arrow-up-right-from-square"></i>
+  </span>
+
+</a>
+
+
+<br> <h3>My Social Media</h3>
+
+      <!-- Instagram -->
+      <a class="social instagram"
+         href="https://www.instagram.com/ali_kazim_abdllah?igsh=MW8yZnQydXF4NDA3bQ%253D%253D&utm_source=qr"
+         target="_blank">
+
+        <span class="icon">
+          <i class="fa-brands fa-instagram"></i>
+        </span>
+
+        <span class="name">
+          Instagram
+        </span>
+
+        <span class="arrow">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </span>
+
+      </a>
+
+
+      <!-- Facebook -->
+      <a class="social facebook"
+         href="https://www.facebook.com/ali.kadhm.737?mibextid=wwXIfr&rdid=UN8wysIrsSrmCmVM&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1CtS2wGSBd%2F%3Fmibextid%3DwwXIfr#"
+         target="_blank">
+
+        <span class="icon">
+          <i class="fa-brands fa-facebook-f"></i>
+        </span>
+
+        <span class="name">
+          Facebook
+        </span>
+
+        <span class="arrow">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </span>
+
+      </a>
+
+
+      <!-- TikTok -->
+      <a class="social tiktok"
+         href="https://www.tiktok.com/@ali_tech60?_r=1&_t=ZS-98lbJ53Axlw"
+         target="_blank">
+
+        <span class="icon">
+          <i class="fa-brands fa-tiktok"></i>
+        </span>
+
+        <span class="name">
+          TikTok
+        </span>
+
+        <span class="arrow">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </span>
+
+      </a>
+
+
+      <!-- snapchat -->
+      <a class="social snapchat"
+         href="https://www.snapchat.com/@ali_tech60?invite_id=r20K6Ir9&locale=en_IQ&share_id=AT-rU6I4R2iyq2iKyPja6g&sid=7c7503a746ed430eaaf7de940d4f7ce9"
+         target="_blank">
+
+        <span class="icon">
+          <i class="fa-brands fa-snapchat"></i>
+        </span>
+
+        <span class="name">
+          Snapchat
+        </span>
+
+        <span class="arrow">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </span>
+
+      </a>
+
+
+      <!-- Telegram -->
+      <a class="social telegram"
+         href="https://t.me/ali_kazm_abdullah"
+         target="_blank">
+
+        <span class="icon">
+          <i class="fa-brands fa-telegram"></i>
+        </span>
+
+        <span class="name">
+          Telegram
+        </span>
+
+        <span class="arrow">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </span>
+
+      </a>
+
+
+      <!-- WhatsApp -->
+      <a class="social whatsapp"
+         href="https://wa.me/ali_kazm_abdullah"
+         target="_blank">
+
+        <span class="icon">
+          <i class="fa-brands fa-whatsapp"></i>
+        </span>
+
+        <span class="name">
+          WhatsApp
+        </span>
+
+        <span class="arrow">
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </span>
+
+      </a>
+
+    </div>
+
+
+    <footer>
+      © 2026 ALI TECH
+    </footer>
+
+  </div>
+
+</body>
+</html>
+
+
+</div>
+</body>
+</html>
+
+
+
